@@ -1,0 +1,155 @@
+format: clementina-project
+version: 1
+name: BULWARK
+target:
+  machine: clementina-6502
+assets:
+  palettes:
+    - assets/palettes/armor.palette.json
+    - assets/palettes/beacon.palette.json
+    - assets/palettes/bonus.palette.json
+    - assets/palettes/brick.palette.json
+    - assets/palettes/enemy.palette.json
+    - assets/palettes/fx.palette.json
+    - assets/palettes/hud.palette.json
+    - assets/palettes/ice.palette.json
+    - assets/palettes/item.palette.json
+    - assets/palettes/logo.palette.json
+    - assets/palettes/player.palette.json
+    - assets/palettes/steel.palette.json
+    - assets/palettes/trees.palette.json
+    - assets/palettes/ui-hi.palette.json
+    - assets/palettes/ui.palette.json
+    - assets/palettes/water.palette.json
+  paletteConfigs:
+    - assets/palette-configs/main.palette-config.json
+  tilesets:
+    - assets/tilesets/sprites.tileset.json
+    - assets/tilesets/ui.tileset.json
+    - assets/tilesets/terrain1.tileset.json
+    - assets/tilesets/terrain2.tileset.json
+    - assets/tilesets/terrain3.tileset.json
+    - assets/tilesets/terrain4.tileset.json
+    - assets/tilesets/terrain5.tileset.json
+  backgrounds:
+    - assets/backgrounds/title.background.json
+    - assets/backgrounds/panel.background.json
+  overlays: []
+  shapes: []
+  animations: []
+  instruments:
+    - assets/instruments/arp.instrument.json
+    - assets/instruments/bass.instrument.json
+    - assets/instruments/bassp.instrument.json
+    - assets/instruments/bell.instrument.json
+    - assets/instruments/brass.instrument.json
+    - assets/instruments/bsaw.instrument.json
+    - assets/instruments/clank.instrument.json
+    - assets/instruments/flute.instrument.json
+    - assets/instruments/ghost.instrument.json
+    - assets/instruments/grit.instrument.json
+    - assets/instruments/hat.instrument.json
+    - assets/instruments/horn.instrument.json
+    - assets/instruments/kick.instrument.json
+    - assets/instruments/ohat.instrument.json
+    - assets/instruments/pad.instrument.json
+    - assets/instruments/pluck.instrument.json
+    - assets/instruments/reed.instrument.json
+    - assets/instruments/snare.instrument.json
+  songs:
+    - assets/songs/title.song.json
+    - assets/songs/start.song.json
+    - assets/songs/battle1.song.json
+    - assets/songs/battle2.song.json
+    - assets/songs/battle3.song.json
+    - assets/songs/battle4.song.json
+    - assets/songs/battle5.song.json
+    - assets/songs/tally.song.json
+    - assets/songs/gameover.song.json
+    - assets/songs/ending.song.json
+  sounds:
+    - assets/sounds/fire.sound.json
+    - assets/sounds/brick.sound.json
+    - assets/sounds/steel.sound.json
+    - assets/sounds/boom.sound.json
+    - assets/sounds/bigboom.sound.json
+    - assets/sounds/appear.sound.json
+    - assets/sounds/pickup.sound.json
+    - assets/sounds/life.sound.json
+    - assets/sounds/pause.sound.json
+    - assets/sounds/select.sound.json
+    - assets/sounds/tick.sound.json
+build:
+  outputDirectory: build
+  assembly:
+    sources:
+      - src/main.s
+    linkerConfig: link.cfg
+    outputName: bulwark
+    loadAddress: $1800
+    entrySymbol: game_start
+    includeDirectories:
+      - src
+  assets:
+    folder: ASSETS
+    slots:
+      - {name: title, mia: $14000, size: $800}
+      - {name: panel, mia: $14800, size: $800}
+      - {name: terrain1, mia: $15000, size: $1800}
+      - {name: terrain2, mia: $16800, size: $1800}
+      - {name: terrain3, mia: $18000, size: $1800}
+      - {name: terrain4, mia: $19800, size: $1800}
+      - {name: terrain5, mia: $1B000, size: $1800}
+      - {name: m_title, mia: $1C800, size: $1800}
+      - {name: m_start, mia: $1E000, size: $1800}
+      - {name: m_battle1, mia: $1F800, size: $1800}
+      - {name: m_battle2, mia: $21000, size: $1800}
+      - {name: m_battle3, mia: $22800, size: $1800}
+      - {name: m_battle4, mia: $24000, size: $1800}
+      - {name: m_battle5, mia: $25800, size: $1800}
+      - {name: m_tally, mia: $27000, size: $1800}
+      - {name: m_gameover, mia: $28800, size: $1800}
+      - {name: m_ending, mia: $2A000, size: $1800}
+      - {name: x_fire, mia: $2B800, size: $400}
+      - {name: x_brick, mia: $2BC00, size: $400}
+      - {name: x_steel, mia: $2C000, size: $400}
+      - {name: x_boom, mia: $2C400, size: $400}
+      - {name: x_bigboom, mia: $2C800, size: $400}
+      - {name: x_appear, mia: $2CC00, size: $400}
+      - {name: x_pickup, mia: $2D000, size: $400}
+      - {name: x_life, mia: $2D400, size: $400}
+      - {name: x_pause, mia: $2D800, size: $400}
+      - {name: x_select, mia: $2DC00, size: $400}
+      - {name: x_tick, mia: $2E000, size: $400}
+    include:
+      - {kind: paletteConfig, id: palette-config:main, slot: palettes}
+      - {kind: tileset, id: tileset:sprites, slot: chr2}
+      - {kind: tileset, id: tileset:ui, slot: chr3}
+      - {kind: background, id: background:title, slot: title}
+      - {kind: background, id: background:panel, slot: panel}
+      - {kind: tileset, id: tileset:terrain1, slot: terrain1}
+      - {kind: tileset, id: tileset:terrain2, slot: terrain2}
+      - {kind: tileset, id: tileset:terrain3, slot: terrain3}
+      - {kind: tileset, id: tileset:terrain4, slot: terrain4}
+      - {kind: tileset, id: tileset:terrain5, slot: terrain5}
+      - {kind: song, id: song:title, slot: m_title}
+      - {kind: song, id: song:start, slot: m_start}
+      - {kind: song, id: song:battle1, slot: m_battle1}
+      - {kind: song, id: song:battle2, slot: m_battle2}
+      - {kind: song, id: song:battle3, slot: m_battle3}
+      - {kind: song, id: song:battle4, slot: m_battle4}
+      - {kind: song, id: song:battle5, slot: m_battle5}
+      - {kind: song, id: song:tally, slot: m_tally}
+      - {kind: song, id: song:gameover, slot: m_gameover}
+      - {kind: song, id: song:ending, slot: m_ending}
+      - {kind: sound, id: sound:fire, slot: x_fire}
+      - {kind: sound, id: sound:brick, slot: x_brick}
+      - {kind: sound, id: sound:steel, slot: x_steel}
+      - {kind: sound, id: sound:boom, slot: x_boom}
+      - {kind: sound, id: sound:bigboom, slot: x_bigboom}
+      - {kind: sound, id: sound:appear, slot: x_appear}
+      - {kind: sound, id: sound:pickup, slot: x_pickup}
+      - {kind: sound, id: sound:life, slot: x_life}
+      - {kind: sound, id: sound:pause, slot: x_pause}
+      - {kind: sound, id: sound:select, slot: x_select}
+      - {kind: sound, id: sound:tick, slot: x_tick}

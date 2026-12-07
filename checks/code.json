@@ -1,0 +1,6 @@
+{
+  "format": "clementina-code-check",
+  "version": 1,
+  "settleCycles": 10000000,
+  "memory": [{"address": 640, "bytes": [66, 87, 1]}]
+}
