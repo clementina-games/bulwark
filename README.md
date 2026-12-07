@@ -32,8 +32,8 @@ or copy `build/sd` to a card and type `RUN "BOOT.BAS"`.
   Destroy them all to clear the stage. A shell that reaches the Beacon ends
   the game, and so does losing your last tank. You start with 3 tanks and
   earn one more at 20,000 points.
-- Enemies: BASIC (100), FAST (200), POWER with fast shells (300), ARMOR,
-  which takes four hits (400). The 4th, 11th and 18th tank of a stage flash
+- Enemies: BADGER (100), the quick FERRET (200), PIKE with fast shells
+  (300) and AUROCHS, which takes four hits (400). The 4th, 11th and 18th tank of a stage flash
   red: hit one and a power-up appears.
 - Power-ups (500 points each): chevron (upgrade: fast shells, then two
   shells, then shells that cut steel), blast (every enemy on the field),

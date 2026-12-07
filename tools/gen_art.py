@@ -1834,10 +1834,10 @@ def mock_screen(r, ter, ui, sp, path):
     tank(1, 0, PAL_PLAYER, 4, 11, oy=-6)                  # the Wren, level 1, moving up
     x, y = fp(4, 10, 4, -2)
     cv.tile(sp, SP_SHELL_UP, pal888(PAL_FX), x, y, transparent=True)
-    tank(4, 0, PAL_ENEMY, 0, 1, fy=True, oy=4)            # basic, down
-    tank(5, 3, PAL_ENEMY, 9, 3, fx=True, ox=2)            # fast, left
-    tank(6, 1, PAL_ENEMY, 12, 5, fy=True)                 # power, down
-    tank(7, 2, PAL_ARMOR, 7, 2, ox=4)                     # armor, right
+    tank(4, 0, PAL_ENEMY, 0, 1, fy=True, oy=4)            # badger, down
+    tank(5, 3, PAL_ENEMY, 9, 3, fx=True, ox=2)            # ferret, left
+    tank(6, 1, PAL_ENEMY, 12, 5, fy=True)                 # pike, down
+    tank(7, 2, PAL_ARMOR, 7, 2, ox=4)                     # aurochs, right
     tank(4, 1, PAL_BONUS, 2, 8, fy=True, ox=0)            # bonus tank flashing red
     tank(5, 0, PAL_ENEMY, 0, 3, ox=6, oy=4)               # half hidden under the trees
     tank(3, 2, PAL_PLAYER, 10, 9)                         # a level-3 Wren for comparison

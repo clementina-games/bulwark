@@ -213,7 +213,7 @@ level_lo:  .lobytes L1, L2, ...
 level_hi:  .hibytes L1, L2, ...
 L1:
   .byte region            ; 0-4
-  .byte t, t, ... (20)    ; enemy kinds in arrival order: 0 basic, 1 fast, 2 power, 3 armor
+  .byte t, t, ... (20)    ; enemy kinds in arrival order: 0 badger, 1 ferret, 2 pike, 3 aurochs
   .byte ... (78)          ; 13 x 12 = 156 block codes, row-major, two per byte, first in the high nibble
 ```
 
@@ -249,7 +249,7 @@ harder through the campaign. All 35 layouts are original.
 - 1 player, 3 tanks to start, +1 at 20,000 points. Each stage sends 20
   enemies, at most 4 on the field (5 from stage 21). Enemies 4, 11 and 18
   of a stage are bonus tanks: they flash, and hitting one drops a power-up.
-- Points: basic 100, fast 200, power 300, armor 400 (4 hits), power-up 500.
+- Points: badger 100, ferret 200, pike 300, aurochs 400 (4 hits), power-up 500.
 - Upgrade levels: 1 fast shells, 2 two shells at once, 3 shells cut steel.
   Losing a tank resets the level to 0.
 - Shells cut bricks 4 px deep across 16 px; at level 3 8 px and steel too.

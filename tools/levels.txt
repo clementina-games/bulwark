@@ -9,7 +9,7 @@
 ;
 ; REGION: 0 MEADOW (1-7), 1 DESERT (8-14), 2 TUNDRA (15-21),
 ;         3 RUINS (22-28), 4 VOLCANO (29-35).
-; ENEMIES: 20 letters in arrival order: B basic, F fast, P power, A armor.
+; ENEMIES: 20 letters in arrival order: B badger, F ferret, P pike, A aurochs.
 ;
 ; Blocks (each 16 x 16 px = 2 x 2 tiles):
 ;   .  empty          #  brick           @  steel

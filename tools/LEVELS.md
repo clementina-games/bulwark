@@ -8,41 +8,41 @@ All 35 layouts are original designs for BULWARK. Previews:
 
 | # | Region | Name | Enemies (arrival order) | Mix |
 | ---: | --- | --- | --- | --- |
-| 1 | MEADOW | FIRST LIGHT | `BBBBBBBFBBBBBBBFBBBB` | 18 basic 2 fast |
-| 2 | MEADOW | ORCHARD ROWS | `BBBBBFBBBBBFBPBBBBFB` | 16 basic 3 fast 1 power |
-| 3 | MEADOW | MILL POND | `BBBBFBBPBFBBBBFBBBPF` | 14 basic 4 fast 2 power |
-| 4 | MEADOW | STONE FENCES | `BBBFBBPBFBBBBAFBBPFB` | 13 basic 4 fast 2 power 1 armor |
-| 5 | MEADOW | HAYSTACKS | `BBBFPBBBFBBPAFBBBPBF` | 12 basic 4 fast 3 power 1 armor |
-| 6 | MEADOW | THE ARROW | `BBFBBPFBBBPFBABFBBPF` | 11 basic 5 fast 3 power 1 armor |
-| 7 | MEADOW | OLD FARMHOUSE | `BBBFPBBFAPBBFBPBBAFP` | 10 basic 4 fast 4 power 2 armor |
-| 8 | DESERT | DUNE SEA | `BFBBBPFABBFFBBBFPBFA` | 10 basic 6 fast 2 power 2 armor |
-| 9 | DESERT | OASIS | `BBFBPFBBAFBPBFFBBAPF` | 9 basic 6 fast 3 power 2 armor |
-| 10 | DESERT | CANYON GATE | `BFBPBFABFPBBFPBFBFAP` | 8 basic 6 fast 4 power 2 armor |
-| 11 | DESERT | THREE PYRAMIDS | `BBFPBFABPBFBABFPBPFA` | 8 basic 5 fast 4 power 3 armor |
-| 12 | DESERT | SIDEWINDER | `BBFBPFAFBPBFAPBFBAPF` | 7 basic 6 fast 4 power 3 armor |
-| 13 | DESERT | MIRAGE | `BFPBAFBPFBPFBAPFBFAP` | 6 basic 6 fast 5 power 3 armor |
-| 14 | DESERT | SANDSTORM | `BBFPAFPBBAFPBFPABFPA` | 6 basic 5 fast 5 power 4 armor |
-| 15 | TUNDRA | FROZEN LAKE | `BFPBAFBFPBAFBPAFBFPA` | 6 basic 6 fast 4 power 4 armor |
-| 16 | TUNDRA | ICE FLOES | `BFBPFAPFBAFBFPAFBFPA` | 5 basic 7 fast 4 power 4 armor |
-| 17 | TUNDRA | GLACIER PASS | `BFBPFAPBFAPBFAFBPPFA` | 5 basic 6 fast 5 power 4 armor |
-| 18 | TUNDRA | SNOW FORT | `BFPAFBFPFBAPFPBAFAPF` | 4 basic 7 fast 5 power 4 armor |
-| 19 | TUNDRA | CREVASSES | `BFPFBAPFAPBFPFPBAFPA` | 4 basic 6 fast 6 power 4 armor |
-| 20 | TUNDRA | WHITE SPIRAL | `BFPAFBPFABPAFFPBAFPA` | 4 basic 6 fast 5 power 5 armor |
-| 21 | TUNDRA | WHITEOUT | `BFPFAPBFAFPAFPBFAFPA` | 3 basic 7 fast 5 power 5 armor |
-| 22 | RUINS | BROKEN CITY | `BFPBAPFPAFBAPFPBAFPA` | 4 basic 5 fast 6 power 5 armor |
-| 23 | RUINS | CROSSROADS | `BFPAFPFBPAFPABFAPFPA` | 3 basic 6 fast 6 power 5 armor |
-| 24 | RUINS | THE CITADEL | `BFPPAFBAPFPPAFBAPFPA` | 3 basic 5 fast 7 power 5 armor |
-| 25 | RUINS | SKYLINE | `FPBAFPAFPAFBPAFPAFPA` | 2 basic 6 fast 6 power 6 armor |
-| 26 | RUINS | X MARKS THE SPOT | `FBPFAPAFFAPBFAPFFAPA` | 2 basic 7 fast 5 power 6 armor |
-| 27 | RUINS | SUBWAY | `FPBAFPAFPAFBPAFPAFPA` | 2 basic 6 fast 6 power 6 armor |
-| 28 | RUINS | IRON GRID | `FPBAPFAPAFAPFBAPAFPA` | 2 basic 5 fast 6 power 7 armor |
-| 29 | VOLCANO | LAVA FIELDS | `FBPAFAPFAPFBAFAPPAFA` | 2 basic 6 fast 5 power 7 armor |
-| 30 | VOLCANO | FIRE RIVER | `FPAFPBAFPAFAPFAPAFPA` | 1 basic 6 fast 6 power 7 armor |
-| 31 | VOLCANO | MAGMA FORK | `FPFAAPFBFAPAFPFAFAPA` | 1 basic 7 fast 5 power 7 armor |
-| 32 | VOLCANO | CALDERA RIM | `FPAPFAAPBFAPAFPAFAPA` | 1 basic 5 fast 6 power 8 armor |
-| 33 | VOLCANO | ASH TUNNELS | `FPAFPAFAPAFPAFAPFPAA` | 6 fast 6 power 8 armor |
-| 34 | VOLCANO | BRIMSTONE | `FPAAPFAPAFAPFPAAFPAA` | 5 fast 6 power 9 armor |
-| 35 | VOLCANO | LAST BULWARK | `PFAAPAFPAAFAPAPAFPAA` | 4 fast 6 power 10 armor |
+| 1 | MEADOW | FIRST LIGHT | `BBBBBBBFBBBBBBBFBBBB` | 18 badger 2 ferret |
+| 2 | MEADOW | ORCHARD ROWS | `BBBBBFBBBBBFBPBBBBFB` | 16 badger 3 ferret 1 pike |
+| 3 | MEADOW | MILL POND | `BBBBFBBPBFBBBBFBBBPF` | 14 badger 4 ferret 2 pike |
+| 4 | MEADOW | STONE FENCES | `BBBFBBPBFBBBBAFBBPFB` | 13 badger 4 ferret 2 pike 1 aurochs |
+| 5 | MEADOW | HAYSTACKS | `BBBFPBBBFBBPAFBBBPBF` | 12 badger 4 ferret 3 pike 1 aurochs |
+| 6 | MEADOW | THE ARROW | `BBFBBPFBBBPFBABFBBPF` | 11 badger 5 ferret 3 pike 1 aurochs |
+| 7 | MEADOW | OLD FARMHOUSE | `BBBFPBBFAPBBFBPBBAFP` | 10 badger 4 ferret 4 pike 2 aurochs |
+| 8 | DESERT | DUNE SEA | `BFBBBPFABBFFBBBFPBFA` | 10 badger 6 ferret 2 pike 2 aurochs |
+| 9 | DESERT | OASIS | `BBFBPFBBAFBPBFFBBAPF` | 9 badger 6 ferret 3 pike 2 aurochs |
+| 10 | DESERT | CANYON GATE | `BFBPBFABFPBBFPBFBFAP` | 8 badger 6 ferret 4 pike 2 aurochs |
+| 11 | DESERT | THREE PYRAMIDS | `BBFPBFABPBFBABFPBPFA` | 8 badger 5 ferret 4 pike 3 aurochs |
+| 12 | DESERT | SIDEWINDER | `BBFBPFAFBPBFAPBFBAPF` | 7 badger 6 ferret 4 pike 3 aurochs |
+| 13 | DESERT | MIRAGE | `BFPBAFBPFBPFBAPFBFAP` | 6 badger 6 ferret 5 pike 3 aurochs |
+| 14 | DESERT | SANDSTORM | `BBFPAFPBBAFPBFPABFPA` | 6 badger 5 ferret 5 pike 4 aurochs |
+| 15 | TUNDRA | FROZEN LAKE | `BFPBAFBFPBAFBPAFBFPA` | 6 badger 6 ferret 4 pike 4 aurochs |
+| 16 | TUNDRA | ICE FLOES | `BFBPFAPFBAFBFPAFBFPA` | 5 badger 7 ferret 4 pike 4 aurochs |
+| 17 | TUNDRA | GLACIER PASS | `BFBPFAPBFAPBFAFBPPFA` | 5 badger 6 ferret 5 pike 4 aurochs |
+| 18 | TUNDRA | SNOW FORT | `BFPAFBFPFBAPFPBAFAPF` | 4 badger 7 ferret 5 pike 4 aurochs |
+| 19 | TUNDRA | CREVASSES | `BFPFBAPFAPBFPFPBAFPA` | 4 badger 6 ferret 6 pike 4 aurochs |
+| 20 | TUNDRA | WHITE SPIRAL | `BFPAFBPFABPAFFPBAFPA` | 4 badger 6 ferret 5 pike 5 aurochs |
+| 21 | TUNDRA | WHITEOUT | `BFPFAPBFAFPAFPBFAFPA` | 3 badger 7 ferret 5 pike 5 aurochs |
+| 22 | RUINS | BROKEN CITY | `BFPBAPFPAFBAPFPBAFPA` | 4 badger 5 ferret 6 pike 5 aurochs |
+| 23 | RUINS | CROSSROADS | `BFPAFPFBPAFPABFAPFPA` | 3 badger 6 ferret 6 pike 5 aurochs |
+| 24 | RUINS | THE CITADEL | `BFPPAFBAPFPPAFBAPFPA` | 3 badger 5 ferret 7 pike 5 aurochs |
+| 25 | RUINS | SKYLINE | `FPBAFPAFPAFBPAFPAFPA` | 2 badger 6 ferret 6 pike 6 aurochs |
+| 26 | RUINS | X MARKS THE SPOT | `FBPFAPAFFAPBFAPFFAPA` | 2 badger 7 ferret 5 pike 6 aurochs |
+| 27 | RUINS | SUBWAY | `FPBAFPAFPAFBPAFPAFPA` | 2 badger 6 ferret 6 pike 6 aurochs |
+| 28 | RUINS | IRON GRID | `FPBAPFAPAFAPFBAPAFPA` | 2 badger 5 ferret 6 pike 7 aurochs |
+| 29 | VOLCANO | LAVA FIELDS | `FBPAFAPFAPFBAFAPPAFA` | 2 badger 6 ferret 5 pike 7 aurochs |
+| 30 | VOLCANO | FIRE RIVER | `FPAFPBAFPAFAPFAPAFPA` | 1 badger 6 ferret 6 pike 7 aurochs |
+| 31 | VOLCANO | MAGMA FORK | `FPFAAPFBFAPAFPFAFAPA` | 1 badger 7 ferret 5 pike 7 aurochs |
+| 32 | VOLCANO | CALDERA RIM | `FPAPFAAPBFAPAFPAFAPA` | 1 badger 5 ferret 6 pike 8 aurochs |
+| 33 | VOLCANO | ASH TUNNELS | `FPAFPAFAPAFPAFAPFPAA` | 6 ferret 6 pike 8 aurochs |
+| 34 | VOLCANO | BRIMSTONE | `FPAAPFAPAFAPFPAAFPAA` | 5 ferret 6 pike 9 aurochs |
+| 35 | VOLCANO | LAST BULWARK | `PFAAPAFPAAFAPAPAFPAA` | 4 ferret 6 pike 10 aurochs |
 
 Rules checked on every build: 13 x 12 blocks, legal characters, the
 Beacon at (6,11) with its fence blocks empty, player spawn (4,11) and
