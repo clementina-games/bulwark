@@ -4,10 +4,15 @@
 //   node tools/bot.mjs [--frames N] [--stage N] [--shots dir] [--every N] [--measure]
 // Prints a line per event and a summary (with --measure: CPU cycles per frame).
 import {spawnSync} from 'node:child_process';
-import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
-import {join, resolve} from 'node:path';
+import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {dirname, join, resolve} from 'node:path';
+import {fileURLToPath} from 'node:url';
 
-const sdk = process.env.CLEMENTINA_SDK ?? join(process.env.HOME, 'development/clementina/clementina-sdk');
+// The SDK checkout: CLEMENTINA_SDK, else a clementina-sdk beside this repo or beside its folder.
+const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const sdk = process.env.CLEMENTINA_SDK
+  ?? [resolve(repo, '../clementina-sdk'), resolve(repo, '../../clementina-sdk')].find(d => existsSync(d))
+  ?? resolve(repo, '../clementina-sdk');
 const {startEmulatorProcess} = await import(join(sdk, 'packages/emulator-client/dist/node.js'));
 const bin = join(process.env.HOME, '.clementina/bin');
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i < 0 ? d : process.argv[i + 1]; };
